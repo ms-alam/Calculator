@@ -1,0 +1,21 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+}
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px; padding: 40px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    text-align: center; color: white;
+}
+input[type="date"] { padding: 12px; border-radius: 8px; border: none; }
+button {
+    background: #f82d09; color: white; border: none; padding: 12px;
+    border-radius: 8px; cursor: pointer; transition: 0.3s;
+}
+button:hover { background: #ff416c; transform: scale(1.02); }
+#result { margin-top: 25px; font-weight: 500; }
